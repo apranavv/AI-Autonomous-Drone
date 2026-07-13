@@ -1,0 +1,28 @@
+
+To launch SITL
+ sim_vehicle.py -v ArduCopter -f gazebo-iris --model JSON --map --console
+
+(–console to show mavproxy console, –map to have the copter on map)
+
+to start gazebo
+gz sim -v4 -r iris_runway.sdf
+
+
+To launch ros2
+> ros2  (in the terminal)
+ros2 node list
+ros2 topic list
+ros2 service list
+ros2 action list
+
+
+Things to do:
+1. finish waypointrenderclass
+2. finish the move/transit function
+3. finish get current position
+4. get current air speed
+5. get global drone speed
+6. get altitude
+7. get GPS location.
+8. finish the transit function in the drone controller.
+
